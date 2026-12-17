@@ -1,0 +1,11 @@
+node_modules
+.next
+*.sqlite*
+*.tsbuildinfo
+output
+.playwright-cli
+*.zip
+.vercel
+.env*
+.DS_Store
+next-env.d.ts
